@@ -1,0 +1,322 @@
+/* ================= HERO ================= */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: linear-gradient(270deg, #667eea, #764ba2, #ff758c, #ff7eb3);
+  background-size: 800% 800%;
+  animation: gradientMove 15s ease infinite;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+  animation: zoomIn 1.5s ease-in-out;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin-bottom: 25px;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+  animation: fadeUp 2s ease-in-out;
+}
+
+/* Tombol Hero */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #ffeb3b;
+  color: #333;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn:hover {
+  background: #ffd600;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn-outline:hover {
+  background: #fff;
+  color: #333;
+  transform: translateY(-3px);
+}
+
+/* Animasi gradasi */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ================= HEADER ================= */
+header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  transition: 0.3s ease;
+}
+
+header.scrolled {
+  background: rgba(0,0,0,0.8);
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+header nav a:hover {
+  color: #ffeb3b;
+  transform: translateY(-2px);
+}
+
+/* ================= SECTIONS ================= */
+section {
+  padding: 80px 20px;
+  min-height: 100vh;
+}
+
+section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+/* ================= ABOUT ================= */
+.about {
+  background: linear-gradient(135deg, #f8f9fa, #e3f2fd);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.about .card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  max-width: 600px;
+}
+
+.about img {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.about .social-links a {
+  color: #333;
+  margin: 0 10px;
+  font-size: 1.3rem;
+  transition: 0.3s;
+}
+
+.about .social-links a:hover {
+  color: #764ba2;
+}
+
+/* ================= PROJECTS ================= */
+.projects {
+  background: linear-gradient(135deg, #e0f7fa, #fff3e0);
+}
+
+.projects .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-card i {
+  font-size: 2rem;
+  color: #667eea;
+  margin-bottom: 15px;
+}
+
+/* ================= CONTACT ================= */
+.contact {
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  text-align: center;
+}
+
+.contact .contact-box {
+  background: white;
+  display: inline-block;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.contact a {
+  display: inline-block;
+  margin: 10px;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.contact a:hover {
+  color: #ff7eb3;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: #fff;
+}
+
+.about img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;          /* biar wajah tetap proporsional */
+  border-radius: 50%;         /* bulat sempurna */
+  border: 4px solid #fff;     /* border putih elegan */
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25); /* shadow halus */
+  margin-bottom: 20px;
+  transition: 0.4s ease;      /* buat animasi hover */
+}
+
+.about img:hover {
+  transform: scale(1.08);     /* efek zoom-in pas hover */
+  box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+}
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+  header {
+    padding: 15px 30px;
+  }
+
+  .hero h2 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  section {
+    padding: 60px 15px;
+  }
+
+  .about .card {
+    padding: 20px;
+  }
+
+  .projects .grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px 15px;
+  }
+
+  header nav {
+    margin-top: 10px;
+  }
+
+  header nav a {
+    margin: 8px;
+    display: inline-block;
+  }
+
+  .hero {
+    padding: 40px 15px;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .about img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .projects .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact .contact-box {
+    padding: 20px;
+    width: 100%;
+  }
+}
